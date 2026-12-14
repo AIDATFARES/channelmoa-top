@@ -1,0 +1,54 @@
+/* ChannelMoa design tokens: aubergine-black page, one lighter plum tone, solid mint main, cream accent, 6-12px corners */
+:root {
+  --bg: #1b1222;
+  --bg-2: #231730;
+  --bg-3: #2a1c3a;
+  --panel: #2b1d3a;
+  --panel-2: #342348;
+  --surface: rgba(43, 29, 58, 0.6);
+  --surface-2: rgba(52, 35, 72, 0.65);
+  --border: rgba(230, 210, 245, 0.13);
+  --border-strong: rgba(230, 210, 245, 0.26);
+
+  --text: #f6f0f8;
+  --text-2: #dccfe6;
+  --muted: #b9a9c9;
+
+  --c1: #6fe3b0;        /* mint, main */
+  --c1-deep: #1f7a58;
+  --c2: #f1e6cf;        /* cream, accent */
+  --c3: #cdeedd;        /* pale mint for links */
+  --c3-soft: #e3f7ec;
+  --ink: #1b1222;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #ffa3b4;
+  --warn: #f5cf7a;
+
+  --grad: #6fe3b0;
+  --grad-warm: #6fe3b0;
+  --grad-text: linear-gradient(#bff3d9, #bff3d9);
+  --shadow: 0 8px 24px -16px rgba(0, 0, 0, 0.6);
+  --glow: none;
+  --lift: 0 12px 28px -18px rgba(0, 0, 0, 0.7);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 5px;
+  --r: 7px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+
+  --container: 1180px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: dark;
+}

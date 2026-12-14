@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64">
+  <g>
+  <rect width="64" height="64" rx="14" fill="#6fe3b0"/>
+  <path d="M44.5 21.5A17 17 0 1 0 44.5 42.5" fill="none" stroke="#1b1222" stroke-width="8" stroke-linecap="round"/>
+  <path d="M29 25.5l11 6.5-11 6.5z" fill="#1b1222"/></g>
+  <text x="76" y="43" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#f6f0f8">Channel<tspan fill="#6fe3b0">Moa</tspan></text>
+</svg>
